@@ -3,5 +3,13 @@ string = 'Hello World!'
 
 def ffnrc(s):
     str_arr = list(s)
+    chars = []
+
+    for char in str_arr:
+        if char not in chars:
+            chars.append(char)
+        else:
+            return char
+    return None
 
 print(ffnrc(string))
