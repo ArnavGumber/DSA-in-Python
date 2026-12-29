@@ -14,10 +14,7 @@ def binary_search(arr, t):
     i_max = len(arr)-1
 
     while i_min < i_max:
-        if (i_max + i_min)% 2 == 0: # Odd
-            i = int((i_max+i_min)/2)
-        elif (i_max + i_min)%2 != 0: # Even
-            i = int((i_max+i_min-1)/2)
+        i = int((i_max+i_min)//2)
 
         if t == arr[i]:
             return i

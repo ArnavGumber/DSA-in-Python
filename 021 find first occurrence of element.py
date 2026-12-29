@@ -1,6 +1,6 @@
 array = [1, 2, 2, 2, 4, 5, 6, 6, 6, 7, 8, 9, 9, 10]
 target = 20
-# Find first occurance of {target} in this array
+# Find first occurrence of {target} in this array
 
 def search(arr: list, t):
     i_min = 0

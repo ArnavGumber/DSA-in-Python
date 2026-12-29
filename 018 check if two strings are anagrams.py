@@ -3,6 +3,8 @@ str2 = 'cdab'
 # Check if these two strings are anagrams
 
 def anagram(s1, s2):
+    if len(s1) != len(s2):
+        return False
     l1 = list(s1)
     l2 = list(s2)
     isAnagram = True
@@ -20,6 +22,6 @@ def anagram(s1, s2):
 print(anagram(str1, str2))
 
 '''
-Time: O(n)
+Time: O(n^2)
 Auxiliary Space: O(n)
 '''

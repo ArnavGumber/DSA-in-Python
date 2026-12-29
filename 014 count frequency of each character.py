@@ -2,10 +2,9 @@ string = 'Hi, my name is Arnav'
 # Count frequency of each character
 
 def count_freq(s):
-    str_arr = list(string.lower())
     chars = {}
 
-    for char in str_arr:
+    for char in s.lower():
         if chars.get(char) == None:
             chars[char] = 1
         else:
